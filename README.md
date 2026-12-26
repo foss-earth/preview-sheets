@@ -81,7 +81,7 @@ Call `dispose` when the host session or scene ends, and dispose cube operation s
 
 ### Settings
 
-`PREVIEW_SHEETS_PARAMETERS` is the `scene.panorama.previewSheets` boolean (default true) under Scenes, Loading and memory. It registers nothing itself; the host registers it. It uses the type-only `@g-ai/3d-ui/settings` contract, so the host supplies `@g-ai/3d-ui` when consuming these declarations.
+`PREVIEW_SHEETS_PARAMETERS` is the `scene.panorama.previewSheets` boolean (default true) under Scenes, Loading and memory. It registers nothing itself; the host registers it. It uses the type-only `@g-ai/tabs-ui/settings` contract, so the host supplies `@g-ai/tabs-ui` when consuming these declarations.
 
 ### Composition
 
@@ -93,7 +93,7 @@ Only the opaque sRGB JPEG and PNG path is supported. There is no progressive JPE
 
 ## Development
 
-This package depends on `@foss-earth/sphere-cubemap` and `@foss-earth/images`, and has `@g-ai/3d-ui` as an optional peer, all at versions that are not published yet. Its own `npm install`, tests and build therefore do not work on their own. Develop it through the app, which uses libraries straight from their checkouts: see [Local source](https://github.com/foss-earth/app#local-source).
+This package depends on `@foss-earth/sphere-cubemap` and `@foss-earth/images`, and has `@g-ai/tabs-ui` as an optional peer, all at versions that are not published yet. Its own `npm install`, tests and build therefore do not work on their own. Develop it through the app, which uses libraries straight from their checkouts: see [Local source](https://github.com/foss-earth/app#local-source).
 
 Scripts in `package.json`: `build`, `typecheck`, `lint`, `test`, `typecheck:consumer`, `check:implementation` and `ci`.
 

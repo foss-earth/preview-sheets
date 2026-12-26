@@ -88,10 +88,10 @@
     "@foss-earth/images": "0.1.0"
   },
   "peerDependencies": {
-    "@g-ai/3d-ui": "0.1.0"
+    "@g-ai/tabs-ui": "0.1.0"
   },
   "peerDependenciesMeta": {
-    "@g-ai/3d-ui": {
+    "@g-ai/tabs-ui": {
       "optional": true
     }
   },

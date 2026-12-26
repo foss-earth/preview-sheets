@@ -1,4 +1,4 @@
-import type { ParameterSpec } from "@g-ai/3d-ui/settings";
+import type { ParameterSpec } from "@g-ai/tabs-ui/settings";
 /** Optional contribution at its existing Scenes home; the host registers it once. */
 export const PREVIEW_SHEETS_PARAMETERS: readonly ParameterSpec[] = [
   {
